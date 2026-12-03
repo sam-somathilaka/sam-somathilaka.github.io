@@ -24,6 +24,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;JavaScript Debug.index_V2.html.executor&quot;: &quot;Run&quot;,
     &quot;JavaScript Debug.nature.html.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
@@ -44,19 +45,23 @@
       <recent name="$PROJECT_DIR$" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/assets/css" />
+      <recent name="$PROJECT_DIR$/assets/img" />
       <recent name="$PROJECT_DIR$/otherside/assets/img/gallery/nature/grandCanyon" />
       <recent name="$PROJECT_DIR$/otherside/assets/img/gallery/nature/lincoln" />
-      <recent name="$PROJECT_DIR$/otherside/assets/img/gallery/nature/rockyMountain" />
-      <recent name="$PROJECT_DIR$/otherside/assets/img/gallery/nature/yellowstone" />
-      <recent name="$PROJECT_DIR$/otherside/assets/img/gallery/nature" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="JavaScript Debug.index_v2.html">
+    <configuration name="index_v2.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/.gitignore/index_v2.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
     <configuration name="nature.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/.gitignore/otherside/nature.html" useBuiltInWebServerPort="true">
       <method v="2" />
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JavaScript Debug.index_v2.html" />
         <item itemvalue="JavaScript Debug.nature.html" />
       </list>
     </recent_temporary>
@@ -88,7 +93,12 @@
       <workItem from="1782080930814" duration="969000" />
       <workItem from="1782083438646" duration="728000" />
       <workItem from="1784321733955" duration="7471000" />
-      <workItem from="1785645926215" duration="750000" />
+      <workItem from="1785645926215" duration="1422000" />
+      <workItem from="1791431029523" duration="2336000" />
+      <workItem from="1791433370821" duration="17000" />
+      <workItem from="1791433398365" duration="181000" />
+      <workItem from="1791433588771" duration="10804000" />
+      <workItem from="1796327826989" duration="701000" />
     </task>
     <servers />
   </component>
